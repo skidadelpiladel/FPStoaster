@@ -1,3 +1,11 @@
-game = "Minecraft"
+import subprocess
+
+
+result = subprocess.run(["pgrep","-if", "sober"])
 print("FPStoaster ready!")
-print("You are playing", game)
+print(result.returncode)
+
+if result.returncode == 0:
+    print("roblox detected")
+else:
+    print("roblox not detected")
