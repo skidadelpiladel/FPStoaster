@@ -13,6 +13,7 @@ if result.returncode == 0:
     optimize = int(input("How much do you want to optimize your game? "))
     if optimize == 1:
         print("You chose Light")
+        subprocess.run(["powerprofilesctl", "set", "performance" ])
     elif optimize == 2:
         print("You chose Medium")
     elif optimize == 3:
